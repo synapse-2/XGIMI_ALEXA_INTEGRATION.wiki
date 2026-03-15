@@ -40,5 +40,10 @@
 
 ## How to Install from v2.0 
 1. Download the ESP32 Flash tool from 
+2. Download the latest full flash release from
+3. Run flash_download_tool_3.9.9_R2.exe
+4. Select the following
+    [alt text](<./images/flash tool image1.jpg>)
+
 
 
