@@ -43,6 +43,8 @@
 2. Download the latest full flash release from
 3. Run flash_download_tool_3.9.9_R2.exe
 4. Select the following
+![flash_tool_image1](https://github.com/user-attachments/assets/3762b975-d201-4617-88c1-7bbd3a252aeb)
+
     [alt text](<images/flash_tool_image1.jpg>)
 
 
