@@ -46,7 +46,7 @@
 ![flash_tool_image1](https://github.com/user-attachments/assets/3762b975-d201-4617-88c1-7bbd3a252aeb)
 
 
-    [alt text](<flash_tool_image1.jpg>)
+    [alt text](<./flash_tool_image1.jpg>)
 
 
 
