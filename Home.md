@@ -136,13 +136,26 @@
 
 # Screen Shots
 1. open browser: http://xgimi-alexa/
+
 2. Main screen
+
     ![alt text](xigimi_remote_screen1.jpg)
+    
 3. Login username:admin, password:admin!
+
     ![alt text](xigimi_remote_screen2.jpg)
+
+
 4. Settings page
+
     ![alt text](xigimi_remote_screen3.jpg)
+
 5. Status Page
+
+
     ![alt text](xigimi_remote_screen4.jpg)
+
 6. Firmware update page
+
+
     ![alt text](xigimi_remote_screen5.jpg)
