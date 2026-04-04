@@ -39,8 +39,9 @@
 
 
 ## How to Install from v2.0 
-1. Download the ESP32 Flash tool from 
-2. Download the latest full flash release from
+1. Download the ESP32 Flash tool from:
+     https://github.com/synapse-2/XGIMI_ALEXA_INTEGRATION/blob/main/Archive/ESP32%20flash%20tool/flash_download_tool.zip
+2. Download the latest full flash release from 
 3. Run flash_download_tool_3.9.9_R2.exe
 4. Select the following:
     1. Chip Type: ESP32-S3
@@ -140,7 +141,7 @@
 2. Main screen
 
     ![alt text](xigimi_remote_screen1.jpg)
-    
+
 3. Login username:admin, password:admin!
 
     ![alt text](xigimi_remote_screen2.jpg)
