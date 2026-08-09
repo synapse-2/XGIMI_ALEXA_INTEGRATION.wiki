@@ -62,7 +62,7 @@
     3. Set Flash/SPI Freq:40
     4. uncheck "do not change bin" 
     5. Slect highest baud avaliable
-    6. Hit erase button 
+    6. Hit "Erase" button 
     7. The staus will go from "SYNC"- > "Download" - > "Finish"
     Sync
     ![SYNC](flash_tool_image3.jpg)
@@ -70,15 +70,15 @@
     ![Download](flash_tool_image4.jpg)
     Finish
     ![Finish](flash_tool_image5.jpg)
-    8. If stuck on "SYNC" try htting the "REST" button on the ESP32
+    8. If stuck on "SYNC" in the dos window try htting the "REST" button on the ESP32
     9. If still stuck You may need to power up the ESP32 chip by holding the boot button while inserting the usb cable to get to "BOOTLOADER" mode
 
 11. Now fill in the firmware files
 12. Use the following to file names and address location 
-    a. file name: bootloader.bin @ 0x0
-    b. filename: partitions.bin @ 0x8000 
-    c. filename firmware.bin @ 0x20000 
-    d. filename fatfs.bin 0x730000
+    1. file name: bootloader.bin @ 0x0
+    2. filename: partitions.bin @ 0x8000 
+    3. filename firmware.bin @ 0x20000 
+    4. filename fatfs.bin 0x731000
 13. Make sure all 4 check boxes next to file names are checked and the names Green
 14. Then hit "START" button 
     ![Start](flash_tool_image11.jpg)
