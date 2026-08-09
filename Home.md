@@ -4,7 +4,7 @@
     1. ESP32S3 - like https://www.amazon.com/Hosyond-Development-Dual-Mode-Compatible-ESP32-S3-WROOM-1/dp/B0F5QCK6X5/
 
 ## Software required:
-    1. None - if do not need to compile 
+    1. None - if do not need to compile use the flash procedure
     2. Compile and change: 
         1. VS code 
         2. pioarduino
@@ -41,7 +41,8 @@
 ## How to Install from v2.0 
 1. Download the ESP32 Flash tool from:
      https://github.com/synapse-2/XGIMI_ALEXA_INTEGRATION/blob/main/Archive/ESP32%20flash%20tool/flash_download_tool.zip
-2. Download the latest full flash release from 
+2. Download the latest full flash release from (these are the files with .bin extension):
+    https://github.com/synapse-2/XGIMI_ALEXA_INTEGRATION/releases/latest
 3. Run flash_download_tool_3.9.9_R2.exe
 4. Select the following:
     1. Chip Type: ESP32-S3
