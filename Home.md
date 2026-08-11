@@ -126,7 +126,7 @@
 01. Red solid light means we are in AP mode and cannot connect to WiFi - need to configure the WiFi ssid and pass key by joining the ESP_XXXX WiFi network
 
     ![ESP_XXXX WiFi](Usage_AP_image1.jpg)
-02. COnnet to the next work and go to open browser: http://xgimi-alexa/
+02. Connet to the next work and go to open browser: http://xgimi-alexa/
 
 02. Long green blinks mean we have connected to the WiFI network
 03. Red blink light means we have not been able to connect to Arduino IoT clout - need to make sure DeviceID and SecretId are set in the settings page
